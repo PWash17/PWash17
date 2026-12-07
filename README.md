@@ -8,9 +8,3 @@ o	Leadership and communication: I've trained teams, briefed leaders, and explain
 o	Calm under pressure: I deliver in high-stakes, deadline-driven environments
 
 
-Fun facts:
-o	I love reading physical books
-o	I enjoy Peloton and NordicTrack X24 workouts
-o	I love to cook
-o	I enjoy traveling
-
